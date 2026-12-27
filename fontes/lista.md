@@ -79,8 +79,10 @@ Todos em PDF, sem cadastro, na página de [bases de dados](https://www.ba.gov.br
 | [Digitarq](https://digitarq.arquivos.pt), Torre do Tombo | Registo Geral de Mercês, Habilitações do Santo Ofício (completas e incompletas), óbitos de Lisboa, livros de entrada do Hospital de São José | pesquisado. A busca não respeita aspas |
 | [tombo.pt](https://tombo.pt), que leva ao [Digitarq](https://digitarq.arquivos.pt) e aos arquivos de cada distrito | Livros de igreja das freguesias de Portugal, com imagem aberta e sem login | pesquisado por [imptrck](https://github.com/imptrck) em uma freguesia de Aveiro, em 27/12/2026. No Porto e em Lisboa, só vimos que abre |
 | [Projeto Resgate](https://resgate.bn.gov.br), Arquivo Histórico Ultramarino | Papéis da Bahia: Avulsos, e Castro e Almeida | catálogos pesquisados; documentos a abrir, pede verificação |
-| [Arquivos dos Açores](https://arquivos.azores.gov.pt) | Igreja e passaportes | pesquisado em parte |
-| [Cultura Açores, fontes](http://www.culturacores.azores.gov.pt/ig/Fontes.aspx) | Passaportes da Horta, 1836 a 1850 | a abrir |
+| [Repositório Genealógico Nacional](https://porgener.csarmento.uminho.pt/), Universidade do Minho | Famílias montadas a partir dos livros de igreja, quase tudo antes de 1912: pais, casamento, filhos e datas. Grátis, sem login. Só algumas regiões | pesquisado em 27/12/2026. Com um nome comum, trouxe gente do Pico, do Faial e de Guimarães, e deu zero em Angra, Ponta Delgada, Velas e Aveiro. [Como usar](../metodos/11-imigrantes.md#açores-a-família-já-montada-e-o-passaporte) |
+| [Índice de passaportes dos Açores](https://saojorgegenealogy.org/resources/passports/), São Jorge Genealogical Society | 36.575 passaportes: Horta, 1836 a 1908, e Angra, 1832 a 1839 e 1860 a 1869. Nome, idade, terra e destino, muitos para o Brasil. Grátis, sem login | pesquisado em 27/12/2026. [Como usar](../metodos/11-imigrantes.md#açores-a-família-já-montada-e-o-passaporte) |
+| [Arquivos dos Açores](https://arquivos.azores.gov.pt) | Igreja e passaportes | pesquisado em parte. Em 27/12/2026 o site barrou a nossa conexão, também no navegador comum |
+| [Cultura Açores, fontes](http://www.culturacores.azores.gov.pt/ig/Fontes.aspx) | Passaportes da Horta, 1836 a 1850, e livros de igreja | a abrir. Barrou a nossa conexão em 27/12/2026 |
 
 ## Livros
 

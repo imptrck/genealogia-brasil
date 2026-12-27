@@ -29,7 +29,7 @@ A [certidão de naturalização](https://www.gov.br/pt-br/servicos/obter-certida
 
 | País | Comece por |
 |---|---|
-| Portugal | [Digitarq](https://digitarq.arquivos.pt), [tombo.pt](https://tombo.pt) (acha os livros de cada freguesia), [Nós, Portugueses](https://nosportugueses.pt/pt/paroquiais). Passaportes nos arquivos distritais |
+| Portugal | [Digitarq](https://digitarq.arquivos.pt), [tombo.pt](https://tombo.pt) (acha os livros de cada freguesia), [Nós, Portugueses](https://nosportugueses.pt/pt/paroquiais), [Repositório Genealógico Nacional](https://porgener.csarmento.uminho.pt/) (famílias já montadas, em poucas regiões). Passaportes nos arquivos distritais |
 | Itália | [Antenati](https://antenati.cultura.gov.it), registro civil por província |
 | Espanha, Alemanha, Japão, Líbano, Síria, Polônia, Ucrânia | falta escrever. Contribua |
 
@@ -44,6 +44,28 @@ Serve quando você sabe a **freguesia**, que é a paróquia de lá, e o FamilySe
 *Engana* quando os anos do livro têm buraco, ou quando a freguesia mudou de concelho. Alguns lugares, como Guimarães, Lamego, Açores e Madeira, usam o site deles, e o link leva para lá.
 
 Testado em 27/12/2026: [imptrck](https://github.com/imptrck) leu batismos e casamentos de uma freguesia de Aveiro. Nós abrimos livros de uma freguesia do distrito do Porto e de uma do distrito de Lisboa. Os sites de Guimarães e Lamego não carregaram na hora, e o de Coimbra estava em manutenção.
+
+### Açores: a família já montada e o passaporte
+Serve quando o papel do Brasil diz só a ilha, ou quando a foto do livro não abre.
+
+**1. A família.** O [Repositório Genealógico Nacional](https://porgener.csarmento.uminho.pt/), da Universidade do Minho, juntou batismo, casamento e óbito de cada pessoa. Cobre só algumas regiões. No nosso teste havia gente do Pico, do Faial e de Guimarães, e nada em Angra (Terceira), Ponta Delgada (São Miguel) e Velas (São Jorge).
+
+1. Em **Nível**, toque em **Concelho**. O nível Distrito não terminou de carregar.
+2. Em **Local**, escreva três letras e **toque no nome da lista**. A lista mostra também lugar sem nenhum dado: teste com um nome comum antes de acreditar no zero.
+3. Em **Nome**, use `%` no lugar do que falta: `Bento%Jatobá%`. Ponha os anos, com folga.
+4. Passe o mouse no desenho laranja para ver pai, mãe e datas. No verde, o casamento e os filhos.
+5. Em **Filho**, dá para procurar o casal: nome `%Jatobá%`, filho `Bento%`.
+
+Três cuidados:
+- **Quem foi embora costuma ficar sem casamento e sem óbito.** É sinal, não prova.
+- **A idade bateu? Veja se a criança não morreu.** Os pais costumavam dar o mesmo nome ao filho seguinte. Dois irmãos chamados Bento Jatobá é aviso.
+- **Repita sem o ano.** Se o livro de batismos começa tarde, quem nasceu antes fica sem data e a busca por ano não pega. Os anos de cada livro estão no [tombo.pt](https://tombo.pt).
+
+É transcrição de pesquisador, não a foto do livro. Com um candidato só pelo nome e pela época, o nível é **pista**.
+
+**2. O passaporte.** O [índice da São Jorge Genealogical Society](https://saojorgegenealogy.org/resources/passports/) tem 36.575 passaportes: Horta, 1836 a 1908, e Angra, 1832 a 1839 e 1860 a 1869. Traz idade, terra, destino e às vezes o navio. Alguns de Angra dão os pais. Procure um pedaço seguido do nome, como `Bento Jatobá`: ali o `%` deu zero até para nome que existe. Os primeiros costumam dizer só a ilha e "Brasil". Não achou? Pode ter saído antes, com outro nome ou sem passaporte.
+
+Testado em 27/12/2026. No mesmo dia o site do governo dos Açores, onde ficam as fotos, barrou a nossa conexão, e os filmes de lá que tentamos no FamilySearch só abrem em centro parceiro. Se acontecer com você, não tente contornar: anote o livro e peça ao arquivo.
 
 ## Antes de 1822
 Português no Brasil colonial: [Projeto Resgate](https://resgate.bn.gov.br), com papéis do Arquivo Histórico Ultramarino por capitania. A base "Movimentação de Portugueses no Brasil", do [Arquivo Nacional](https://www.gov.br/arquivonacional/pt-br/servicos/bases-de-dados/bases), tem 64 mil registros de 1808 a 1842, com idade, profissão e até descrição física.
