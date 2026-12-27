@@ -220,3 +220,4 @@ Fonte de estado que já tem guia vai para o guia. O resto entra aqui, uma linha 
 
 | Fonte | O que tem, lugar e anos | Situação e dia | Quem mandou |
 |---|---|---|---|
+| [Cartório de Água Branca, Alagoas](https://www.familysearch.org/pt/search/catalog/koha:450387), no FamilySearch | Nascimentos 1889 a 1920, casamentos 1889 a 1921, óbitos 1889 a 1924. Imagem e texto completo abrem de casa, com cadastro grátis. A cidade também se chamava Mata Pequena ou Matinha de Água Branca | pesquisado em 27/12/2026. A busca comum de registros deu zero no filme 4090455, até para "Maria". Usar a de texto completo, presa ao grupo 4090455. A leitura automática erra muito | imptrck |
