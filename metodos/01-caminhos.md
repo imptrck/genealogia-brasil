@@ -115,5 +115,7 @@ Tudo aqui foi usado numa pesquisa real.
 88. Neto com o nome do avô que você imagina: ver quem foi o padrinho do neto. Muitas vezes o nome veio dali.
 89. Pessoa liberta pode usar o sobrenome da casa inteiro num papel e só metade em outro. Quem mostra que é a mesma é o cônjuge e os compadres. Veja em [escravidão](10-escravidao.md#cuidado).
 90. O arquivo da igreja pode ter um inventário antigo dos próprios livros, às vezes já filmado. Ele dá o número e os anos de cada livro. Pedir pelo número poupa a busca de quem atende, e a lista mostra o que já faltava na época. Engana porque é antigo: o livro pode ter mudado de número ou sumido depois.
+91. Chegou por Santos? Buscar na [matrícula da Hospedaria de São Paulo](https://www.museudaimigracao.org.br/acervo/registro-de-matricula) com um pedaço do sobrenome e o ano, sem as partículas ("De", "Di", "Da"), que mudam de um livro para outro. A lista costuma mostrar só o chefe da família. Abrir a página do livro para ver mulher, filhos, pais, navio e, às vezes, a fazenda de destino. A família pode continuar na folha seguinte: trocar o número da página no fim do endereço do PDF.
+92. O FamilySearch só dá o índice de um livro português, ou a imagem está fechada? Procurar a freguesia no [tombo.pt](https://tombo.pt): o link abre o livro no Digitarq, com imagem. Folhear pela margem, onde ficam o nome e o lugar. No fim do século XVIII o batismo já pode trazer os quatro avós, e um papel só confirma duas gerações.
 
 Descobriu outro? Entra aqui, com o próximo número.

@@ -77,6 +77,7 @@ Todos em PDF, sem cadastro, na página de [bases de dados](https://www.ba.gov.br
 | Fonte | O que tem | Situação |
 |---|---|---|
 | [Digitarq](https://digitarq.arquivos.pt), Torre do Tombo | Registo Geral de Mercês, Habilitações do Santo Ofício (completas e incompletas), óbitos de Lisboa, livros de entrada do Hospital de São José | pesquisado. A busca não respeita aspas |
+| [tombo.pt](https://tombo.pt) e [Digitarq](https://digitarq.arquivos.pt), Arquivo Distrital de Aveiro | Livros de igreja das freguesias, com imagem aberta e sem login | pesquisado em uma freguesia, batismos e casamentos, em 27/12/2026 |
 | [Projeto Resgate](https://resgate.bn.gov.br), Arquivo Histórico Ultramarino | Papéis da Bahia: Avulsos, e Castro e Almeida | catálogos pesquisados; documentos a abrir, pede verificação |
 | [Arquivos dos Açores](https://arquivos.azores.gov.pt) | Igreja e passaportes | pesquisado em parte |
 | [Cultura Açores, fontes](http://www.culturacores.azores.gov.pt/ig/Fontes.aspx) | Passaportes da Horta, 1836 a 1850 | a abrir |

@@ -9,7 +9,7 @@ O nome mudou no caminho: Giovanni vira João, Schmidt vira Ximite. Faça a lista
 | Fonte | O que tem |
 |---|---|
 | [Arquivo Nacional, entrada de estrangeiros](https://www.gov.br/pt-br/servicos/consultar-registros-de-entrada-de-estrangeiros-do-acervo-do-arquivo-nacional) | registros de 1875 a 1987, pelo [SIAN](https://sian.an.gov.br). A base do porto do Rio, 1875 a 1910, estava em manutenção em 26/12/2026 |
-| [Museu da Imigração, São Paulo](https://www.museudaimigracao.org.br) | matrículas das hospedarias (a do Brás recebeu gente de 1887 em diante) e listas de bordo de Santos |
+| [Museu da Imigração, São Paulo](https://www.museudaimigracao.org.br/acervo/registro-de-matricula) | matrículas das hospedarias (a do Brás recebeu gente de 1887 em diante), com a página do livro em PDF, sem login, e listas de bordo de Santos. O endereço antigo, inci.org.br/acervodigital, não abria em 27/12/2026. Como usar: caminho 91 de [01-caminhos.md](01-caminhos.md) |
 | [Arquivo Público de Santa Catarina](https://acervo.arquivopublico.sc.gov.br) | índices de nomes de imigrantes em quatro volumes, de 1820 a 1933 |
 | [Joinville](https://www.joinville.sc.gov.br/wp-content/uploads/2016/06/Listas-de-imigrantes-de-Joinville-de-1851-a-1891-e-de-1897-a-1902.pdf) | listas de 1851 a 1891 e de 1897 a 1902, em PDF |
 | [Arquivo Público do Paraná](https://www.administracao.pr.gov.br/ArquivoPublico/Pagina/Registro-de-Imigrantes) | registro de imigrantes |
