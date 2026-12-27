@@ -40,6 +40,12 @@
 
 Trocar um pelo outro transforma um irmão em filho. Desenhe antes de concluir.
 
+**O processo pode provar o que o livro da igreja não diz.** Serve quando a avó troca de sobrenome em cada papel ou o casamento antigo não traz o sobrenome da família.
+1. Procure o processo de qualquer neto ou bisneto do casal, não só o do seu antepassado. A árvore de cima é a mesma.
+2. Leia do começo ao fim: pedido, testemunhas, árvore e cópias dos assentos.
+3. Compare cada cópia com o livro original. A cópia ajuda a ler tinta apagada.
+4. Separe o que é assento copiado do que a testemunha "ouviu dizer aos antigos". O segundo é memória: vale como provável até achar o assento.
+
 ## Como ler
 1. Veja o livro: lugar, ano, o que é. O título no site pode estar errado. A página diz a paróquia dela.
 2. Leia dois ou três assentos vizinhos para aprender a letra e a fórmula do padre.
