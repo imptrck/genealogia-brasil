@@ -3,7 +3,7 @@
 ## Hemeroteca Digital Brasileira
 [memoria.bn.gov.br/hdb](https://memoria.bn.gov.br/hdb/periodico.aspx), da Biblioteca Nacional. Grátis. Em 14/12/2026 a Biblioteca avisava que o acervo voltou ao ar e ainda está sendo completado aos poucos: zero hoje pode virar achado no mês que vem.
 
-**Começo certo:** a [busca por local](https://memoria.bn.gov.br/hdb/uf.aspx). Escolha o estado, todos os períodos, todos os jornais, e a frase entre aspas. Volta a contagem por jornal, sem pedir código. "Lista de ocorrências" dá ano e edição: já é uma linha do tempo.
+**Começo certo:** a [busca por local](https://memoria.bn.gov.br/hdb/uf.aspx). Se abrir na aba "Periódico", clique em "Local". Escolha o estado, todos os períodos, todos os jornais, e a frase entre aspas. Volta a contagem por jornal, sem pedir código. "Lista de ocorrências" dá ano e edição: já é uma linha do tempo.
 
 **O código de verificação** aparece ao abrir a página e volta depois de umas 15 ou 20. Quem digita é a pessoa.
 - Abra uma aba por jornal, a pessoa digita todos de uma vez, e só depois comece a ler.
@@ -22,6 +22,17 @@ O endereço já abre com a busca: `memoria.bn.gov.br/DocReader/docreader.aspx?bi
 - Nome partido em duas linhas some da busca. Zero não é ausência.
 - Sobrenome que é palavra comum traz anúncio de loja.
 - Descobriu a profissão? Mude a busca. O jornal da categoria noticia luto e casamento dos colegas.
+
+## Opcional: pela rua ou pelo trabalho
+Gasta muito. Só use quando a busca pelo nome falhou **e** você já sabe, por um papel, a rua com número, a loja ou a fábrica. Com "lavrador" e nome de cidade não adianta.
+
+**Antes, esgote o nome.** Procure só os dois sobrenomes, entre aspas: `"Jatobá Curió"`. Sem o primeiro nome aparece mais, e também aparece outra gente: confira a época.
+
+Depois procure `"rua do Ipê, 23"` ou a firma. Firma também sai errada: tente `"Sabiá & Filhos"` e `"Sabia & Filhos"`. O filtro de local é o estado, não a cidade. O de tempo é a década, como 1940 a 1949. Escolha os dois **antes** de contar. Passou de umas 50 ocorrências na década? Junte a cidade à frase ou desista.
+
+Espere a contagem terminar. Enquanto carrega, a tela mostra 0 em tudo, e isso não é zero.
+
+Achou? Confirme com um segundo dado, porque a casa e a firma tinham mais gente.
 
 ## Onde está a gente comum
 - **Agradecimentos, missas e convites de enterro** rendem mais que notícia: data da morte, apelido, nome de casada.
