@@ -209,7 +209,7 @@ Existem, servem e não estão na internet. Não vimos nenhum destes.
 - Almanaque da Bahia de 1812, edição fac-símile de 1973.
 
 ## Leis e regras
-Decreto 9.886 de 1888 (registro civil), Decreto 4.857 de 1939, Lei 6.015 de 1973 e Provimento 149 do CNJ (quem pode pedir certidão). O uso de cada uma está em [certidões](../metodos/07-certidoes.md).
+Decreto 9.886 de 1888 (registro civil), [Decreto 19.710 de 1931](https://legis.senado.leg.br/norma/437557/publicacao/15619002) (registro sem multa de quem nasceu desde 1889), Decreto 4.857 de 1939, Lei 6.015 de 1973 e Provimento 149 do CNJ (quem pode pedir certidão). O uso de cada uma está em [certidões](../metodos/07-certidoes.md).
 
 ---
 
