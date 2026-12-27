@@ -50,6 +50,18 @@ O jornal da cidade é pequeno? Leia tudo. A busca achou duas menções, a leitur
 
 O jornal sumiu? Os vizinhos falam dele. Procure o título e a pessoa nos jornais grandes e nos anais da assembleia do mesmo ano. O nome do jornal nem sempre traz o da cidade: ache a lista no catálogo de microfilmes do arquivo do estado.
 
+## Jornal da diocese: que paróquia atendia o povoado
+Serve quando você sabe o povoado, mas não sabe em que igreja pedir o batismo ou o casamento. Ajuda ainda mais se o povoado mudou de nome ou não existe mais.
+1. Descubra a diocese da cidade na época. Ela pode ter mudado.
+2. Procure o jornal dela na biblioteca da universidade, no arquivo do estado e na Hemeroteca.
+3. Busque o nome do **povoado**, não o da pessoa. Teste a grafia antiga.
+4. Anote a paróquia, o padre e o ano. Confira na imagem da página.
+5. Peça o registro a essa paróquia. O livro costuma ficar na sede, não na capela.
+
+Exemplo: o povoado do Ipê não existe mais. O jornal de 1964 põe o Ipê na lista da paróquia do Cedro. O batismo de Bento Jatobá se pede no Cedro.
+
+Engana porque o limite da paróquia muda com o tempo: use uma edição perto da data. E gente pobre raramente aparece pelo nome: zero aqui não diz nada sobre a pessoa. Um acervo para começar é [Jornais de Sergipe](https://jornaisdesergipe.ufs.br).
+
 ## Diário oficial e da justiça
 Alguns tribunais e estados têm o acervo com busca por palavra. Procure:
 - edital de casamento, pelo nome do **pai** seguido de "e de": aparecem os irmãos que a família esqueceu;
